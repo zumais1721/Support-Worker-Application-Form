@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support Worker Application</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <main>
+    <h1>Support Worker Application Form</h1>
+
+    <!-- Progress Bar -->
+    <div class="progress-container">
+      <div class="progress-bar" id="progress-bar"></div>
+    </div>
+
+    <form>
+      <!-- Confirmation Message -->
+      <div id="confirmation" class="hidden">
+        ✅ Thank you! Your application has been submitted.
+      </div>
+
+      <!-- Personal Info -->
+      <fieldset>
+        <legend>Personal Information</legend>
+
+        <label for="full-name">Full Name</label>
+        <input type="text" id="full-name" name="full-name" placeholder="Enter your full name" required />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" required />
+
+        <label for="address">Address</label>
+        <textarea id="address" name="address" rows="3" required></textarea>
+      </fieldset>
+
+      <!-- Availability -->
+      <fieldset>
+        <legend>Availability</legend>
+
+        <label>Days Available:</label>
+        <div class="checkbox-group">
+          <label><input type="checkbox" name="days" value="mon"> Mon</label>
+          <label><input type="checkbox" name="days" value="tue"> Tue</label>
+          <label><input type="checkbox" name="days" value="wed"> Wed</label>
+          <label><input type="checkbox" name="days" value="thu"> Thu</label>
+          <label><input type="checkbox" name="days" value="fri"> Fri</label>
+          <label><input type="checkbox" name="days" value="sat"> Sat</label>
+          <label><input type="checkbox" name="days" value="sun"> Sun</label>
+        </div>
+
+        <label>Shifts Available:</label>
+        <div class="checkbox-group">
+          <label><input type="checkbox" name="shift" value="morning"> Morning</label>
+          <label><input type="checkbox" name="shift" value="afternoon"> Afternoon</label>
+          <label><input type="checkbox" name="shift" value="night"> Night</label>
+        </div>
+
+        <label for="start-date">Available Start Date</label>
+        <input type="date" id="start-date" name="start-date" required />
+      </fieldset>
+
+      <!-- Experience -->
+      <fieldset>
+        <legend>Experience & Qualifications</legend>
+
+        <label for="experience">Years of Experience</label>
+        <select id="experience" name="experience">
+          <option value="">Select...</option>
+          <option value="less1">Less than 1 year</option>
+          <option value="1-3">1-3 years</option>
+          <option value="

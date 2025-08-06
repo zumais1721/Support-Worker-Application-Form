@@ -1,0 +1,121 @@
+/* General Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Body */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  padding: 20px;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Container */
+.container {
+  max-width: 700px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  color: #005b99;
+  margin-bottom: 10px;
+}
+
+/* Form Sections */
+form section {
+  margin-bottom: 30px;
+}
+
+form h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+/* Labels and Inputs */
+label {
+  display: block;
+  margin: 10px 0 5px;
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="file"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+/* Checkbox group */
+.checkbox-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.checkbox-group label {
+  font-weight: normal;
+}
+
+/* Button */
+button {
+  background-color: #005b99;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: #003f70;
+}
+.hidden {
+  display: none;
+}
+
+#confirmation {
+  background-color: #d4edda;
+  color: #155724;
+  padding: 15px;
+  border: 1px solid #c3e6cb;
+  border-radius: 5px;
+  margin-top: 20px;
+  font-weight: bold;
+  text-align: center;
+}
+.progress-container {
+  background-color: #e0e0e0;
+  border-radius: 20px;
+  height: 15px;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.progress-bar {
+  background-color: #005b99;
+  height: 100%;
+  width: 0%;
+  border-radius: 20px;
+  transition: width 0.3s ease-in-out;
+}
